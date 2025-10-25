@@ -1,0 +1,350 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="MarcaTech — Landing de tecnología optimizada, responsive y con integración PayPal." />
+  <title>MarcaTech — Acelera tu producto</title>
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#051018">
+  <!-- PayPal SDK (reemplaza YOUR_PAYPAL_CLIENT_ID por tu client-id real) -->
+  <script src="https://www.paypal.com/sdk/js?client-id=AbaXUm6VR0lYv3wE8FkBUytBXFnaRjabf48Lkn9CqhexS6qztYJnGUQZv5LJS_BlY1mzGzv4y2W-HZKv&currency=MXN" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-row">
+      <a class="brand" href="#" aria-label="MarcaTech - Inicio">
+        <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+          <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#6AE9D8"/><stop offset="1" stop-color="#6D7BFF"/></linearGradient></defs>
+          <rect width="100" height="100" rx="18" fill="url(#g)"></rect>
+          <text x="50" y="58" text-anchor="middle" font-size="44" fill="#04121A" font-family="Inter, system-ui">MT</text>
+        </svg>
+        <span class="brand-name">MarcaTech</span>
+      </a>
+
+      <nav class="nav" role="navigation" aria-label="Navegación principal">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list" aria-label="Abrir menú">
+          <span class="hamb"></span>
+        </button>
+
+        <ul id="nav-list" class="nav-list" data-visible="false">
+          <li><a class="nav-link" href="#product">Producto</a></li>
+          <li><a class="nav-link" href="#benefits">Beneficios</a></li>
+          <li><a class="nav-link" href="#pricing">Precios</a></li>
+          <li><a class="nav-link nav-cta" href="#contact">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="product" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-grid">
+          <div class="hero-left">
+            <p class="eyebrow">Nuevo · Lanzamiento</p>
+            <h1 id="hero-title" class="hero-title">Acelera tu producto con experiencia y rendimiento reales</h1>
+            <p class="hero-sub">Landing optimizada, arquitectura ligera y mejoras continuas enfocadas en métricas que importan: conversión, velocidad y retención.</p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#pricing">Solicitar demo</a>
+              <a class="btn btn-outline" href="#benefits">Ver beneficios</a>
+            </div>
+
+            <ul class="trust" aria-hidden="true">
+              <li>Integración en 2 semanas</li>
+              <li>Optimización de Core Web Vitals</li>
+              <li>Soporte 24/7</li>
+            </ul>
+          </div>
+
+          <div class="hero-right" aria-hidden="true">
+            <div class="device" data-float>
+              <svg class="device-screen" viewBox="0 0 720 480" preserveAspectRatio="xMidYMid meet" role="img" aria-hidden="true">
+                <defs><linearGradient id="dgrad" x1="0" x2="1"><stop offset="0" stop-color="#061726"/><stop offset="1" stop-color="#0a1922"/></linearGradient></defs>
+                <rect width="720" height="480" rx="18" fill="url(#dgrad)"/>
+                <g transform="translate(36,36)" opacity="0.98">
+                  <rect width="648" height="44" rx="10" fill="#0c2a33"/>
+                  <rect y="88" width="520" height="14" rx="8" fill="#083242"/>
+                  <rect y="120" width="588" height="220" rx="12" fill="#072735"/>
+                  <rect y="356" width="320" height="14" rx="8" fill="#083242"/>
+                </g>
+              </svg>
+
+              <div class="device-badge">Rendimiento · Conversión</div>
+              <div class="device-shadow" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-decor" aria-hidden="true">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M0 40 C200 0 500 120 1200 40 L1200 120 L0 120 Z"></path></svg>
+        <div class="radial"></div>
+      </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section id="benefits" class="section container">
+      <header class="section-head">
+        <h2>Beneficios clave</h2>
+        <p class="lead">Diseño, ingeniería y métricas orientadas a resultados.</p>
+      </header>
+
+      <ul class="cards-grid">
+        <li class="card">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 L12 22 M2 12 L22 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <h3>Conversiones optimizadas</h3>
+          <p>Funnel y microinteracciones que aumentan las ventas.</p>
+        </li>
+
+        <li class="card">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12c0-5 4-9 9-9s9 4 9 9-4 9-9 9-9-4-9-9z" fill="currentColor"/></svg>
+          <h3>Performance</h3>
+          <p>Front-end ligero y auditorías de Core Web Vitals.</p>
+        </li>
+
+        <li class="card">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 L15 8 L22 9 L17 14 L18 21 L12 17 L6 21 L7 14 L2 9 L9 8 Z" fill="currentColor"/></svg>
+          <h3>Escalabilidad técnica</h3>
+          <p>APIs y despliegues que crecen con tu producto.</p>
+        </li>
+
+        <li class="card">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="6" width="16" height="12" rx="2" fill="currentColor"/></svg>
+          <h3>Diseño con propósito</h3>
+          <p>Accesibilidad y experiencia que generan confianza.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- PRICING (con PayPal) -->
+    <section id="pricing" class="section container">
+      <header class="section-head">
+        <h2>Planes simples</h2>
+        <p class="lead">Elige tu plan y paga seguro con PayPal.</p>
+      </header>
+
+      <div class="pricing-grid" role="list">
+        <article class="plan" role="listitem" data-price="5000" data-title="Básico">
+          <h3>Básico</h3>
+          <p class="price"><span class="currency">MXN</span>5,000 <small>/ mes</small></p>
+          <ul class="plan-list"><li>Landing optimizada</li><li>Integración básica</li><li>Soporte email</li></ul>
+          <button class="btn btn-outline btn-buy" type="button">Pagar con PayPal</button>
+        </article>
+
+        <article class="plan plan-featured" role="listitem" data-price="18000" data-title="Pro">
+          <div class="ribbon">Más popular</div>
+          <h3>Pro</h3>
+          <p class="price"><span class="currency">MXN</span>18,000 <small>/ mes</small></p>
+          <ul class="plan-list"><li>Diseño + Desarrollo</li><li>Optimización de conversión</li><li>Soporte 24/7</li></ul>
+          <button class="btn btn-primary btn-buy" type="button">Pagar con PayPal</button>
+        </article>
+
+        <article class="plan" role="listitem" data-price="0" data-title="Enterprise">
+          <h3>Enterprise</h3>
+          <p class="price">A medida</p>
+          <ul class="plan-list"><li>Integraciones avanzadas</li><li>SLAs & soporte</li><li>Auditoría completa</li></ul>
+          <a class="btn btn-outline" href="#contact">Contactar</a>
+        </article>
+      </div>
+
+      <!-- PayPal modal -->
+      <div id="paypal-modal" class="paypal-modal" aria-hidden="true">
+        <div class="paypal-panel" role="dialog" aria-modal="true" aria-labelledby="paypal-title">
+          <button class="modal-close" aria-label="Cerrar">&times;</button>
+          <h3 id="paypal-title">Pagar con PayPal</h3>
+          <p class="muted" id="paypal-desc">Selecciona o confirma el pago en la ventana de PayPal.</p>
+          <div id="paypal-buttons" class="paypal-buttons"></div>
+          <div id="paypal-loading" class="paypal-loading">Cargando PayPal…</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container">
+      <header class="section-head">
+        <h2>Contacto</h2>
+        <p class="lead">Cuéntanos tu reto en 1–2 frases y agendamos una demo.</p>
+      </header>
+
+      <div class="contact-grid">
+        <form class="form" id="contact-form" action="#" method="post" novalidate>
+          <label class="field"><span class="label-text">Nombre</span><input name="nombre" required autocomplete="name"></label>
+          <label class="field"><span class="label-text">Email</span><input name="email" type="email" required autocomplete="email"></label>
+          <label class="field"><span class="label-text">Mensaje</span><textarea name="mensaje" rows="5" required></textarea></label>
+          <div class="form-actions"><button class="btn btn-primary" type="submit">Enviar</button><a class="btn btn-ghost" href="mailto:contacto@marcatech.example">Email directo</a></div>
+        </form>
+
+        <aside class="contact-aside" aria-label="Información de contacto">
+          <div class="contact-card">
+            <h3>Contacto</h3>
+            <p><strong>Email</strong><br>guerovasir13@gmail.com</p>
+            <p><strong>Ubicación</strong><br>Remoto · Monterrey</p>
+            <p class="muted">Disponible por Zoom / Meet · Respuesta en 24h hábiles</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="foot-brand">
+        <span class="brand-name">MarcaTech</span>
+        <p class="muted">Soluciones digitales con foco en resultados.</p>
+      </div>
+
+      <nav class="foot-nav" aria-label="Enlaces de pie">
+        <a href="#product">Producto</a>
+        <a href="#benefits">Beneficios</a>
+        <a href="#pricing">Precios</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+
+      <div class="copyright muted">© <span id="year"></span> MarcaTech</div>
+    </div>
+  </footer>
+
+  <script>
+  (function(){
+    // set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Prevent horizontal overflow glitches
+    document.documentElement.style.overflowX = 'hidden';
+    document.body.style.overflowX = 'hidden';
+
+    // NAV toggle
+    const toggle = document.querySelector('.nav-toggle');
+    const navList = document.getElementById('nav-list');
+    function setNav(open){
+      navList.dataset.visible = open ? "true" : "false";
+      toggle.setAttribute('aria-expanded', String(open));
+      document.documentElement.style.overflow = open ? 'hidden' : '';
+    }
+    toggle.addEventListener('click', ()=> setNav(navList.dataset.visible !== "true"));
+    navList.addEventListener('click', (e)=> { if (e.target.closest('a') && window.innerWidth < 900) setNav(false); });
+
+    // Intersection reveal (adds animation when entering viewport)
+    const observer = new IntersectionObserver((entries, obs)=>{
+      entries.forEach(e=>{
+        if (e.isIntersecting){
+          e.target.classList.add('animate-in');
+          obs.unobserve(e.target);
+        }
+      });
+    }, {threshold: 0.12});
+
+    // Elements to animate
+    const selectors = '.eyebrow, .hero-title, .hero-sub, .btn, .card, .plan, .section-head';
+    const nodes = Array.from(document.querySelectorAll(selectors));
+
+    // Observe them
+    nodes.forEach(n => observer.observe(n));
+
+    // Also do a staggered reveal on load (fixes cases where observer didn't fire)
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setTimeout(()=>{
+        nodes.forEach((el, i) => setTimeout(()=> el.classList.add('animate-in'), i * 70));
+      }, 120);
+    } else {
+      // if reduced motion, just make sure they are visible
+      nodes.forEach(el => el.classList.add('animate-in'));
+    }
+
+    // subtle parallax for device
+    const floats = document.querySelectorAll('[data-float]');
+    let lastY = 0, ticking = false;
+    function onScroll(){ lastY = window.scrollY; if(!ticking){ window.requestAnimationFrame(()=>{ floats.forEach(el=> { const speed = 0.03; const offset = Math.round(lastY * speed); el.style.transform = `translate3d(0, ${offset}px, 0)`; }); ticking = false; }); ticking = true; } }
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) window.addEventListener('scroll', onScroll, {passive:true});
+
+    // PayPal modal & flow (client-side demo)
+    const buyBtns = document.querySelectorAll('.btn-buy');
+    const modal = document.getElementById('paypal-modal');
+    const closeBtn = modal && modal.querySelector('.modal-close');
+    const paypalButtonsContainer = modal && document.getElementById('paypal-buttons');
+    const paypalLoading = modal && document.getElementById('paypal-loading');
+
+    function openModal(plan){
+      if(!modal) return;
+      modal.setAttribute('aria-hidden','false'); modal.classList.add('open');
+      paypalButtonsContainer.innerHTML = '';
+      paypalLoading.style.display = 'block';
+      document.documentElement.style.overflow = 'hidden';
+      renderPayPalButtons(plan);
+    }
+    function closeModal(){
+      if(!modal) return;
+      modal.classList.remove('open'); modal.setAttribute('aria-hidden','true');
+      document.documentElement.style.overflow = '';
+      paypalButtonsContainer.innerHTML = '';
+    }
+    closeBtn && closeBtn.addEventListener('click', closeModal);
+    modal && modal.addEventListener('click', (e)=>{ if(e.target === modal) closeModal(); });
+
+    buyBtns.forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        const planEl = btn.closest('.plan');
+        const price = Number(planEl.dataset.price || 0);
+        const title = planEl.dataset.title || 'Plan';
+        if(price <= 0){ alert('Contacto requerido para Enterprise'); return; }
+        openModal({price, title});
+      });
+    });
+
+    function renderPayPalButtons(plan){
+      if (!window.paypal) { paypalLoading.textContent = 'Error cargando PayPal.'; return; }
+      paypalButtonsContainer.innerHTML = ''; paypalLoading.style.display = 'none';
+      paypal.Buttons({
+        style: { layout: 'vertical', color: 'blue', shape: 'rect', label: 'pay' },
+        createOrder: function(data, actions){
+          return actions.order.create({
+            purchase_units: [{ amount: { currency_code: 'MXN', value: String(plan.price) }, description: plan.title + ' — MarcaTech' }]
+          });
+        },
+        onApprove: function(data, actions){
+          return actions.order.capture().then(function(details){
+            closeModal();
+            alert('Pago recibido. Gracias, ' + (details.payer?.name?.given_name || '') + '. Estado: ' + (details.status || ''));
+          });
+        },
+        onError: function(err){
+          console.error(err); alert('Ocurrió un error con PayPal. Intenta de nuevo.');
+        }
+      }).render('#paypal-buttons');
+    }
+
+    // Contact form basic UX (demo)
+    const form = document.getElementById('contact-form');
+    form && form.addEventListener('submit', function(e){
+      e.preventDefault();
+      const fm = new FormData(form);
+      const name = fm.get('nombre') || 'Amigo';
+      const toast = document.createElement('div'); toast.className = 'toast'; toast.textContent = `Gracias ${name}. Te contactamos pronto.`; document.body.appendChild(toast);
+      setTimeout(()=> toast.classList.add('visible'), 20);
+      setTimeout(()=> { toast.classList.remove('visible'); setTimeout(()=> toast.remove(), 400); }, 3800);
+      form.reset();
+    });
+
+    // accessibility: internal anchors
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', (ev)=>{
+        const href = a.getAttribute('href');
+        if (href.length > 1) {
+          const target = document.querySelector(href);
+          if (target) target.setAttribute('tabindex','-1');
+        }
+      });
+    });
+  })();
+  </script>
+</body>
+</html>
